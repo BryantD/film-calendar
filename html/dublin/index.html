@@ -15,7 +15,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ical.js/1.4.0/ical.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@fullcalendar/icalendar@5.11.3/main.global.min.js"></script>
-    <script>
+    <!--<script>
         theaterRe = /^([^:])+/;
 
         document.addEventListener("DOMContentLoaded", function () {
@@ -60,7 +60,7 @@
                 fcalendar.render();
             }
         });
-    </script>
+    </script>-->
 </head>
 
 <body class="is-preload">
@@ -74,8 +74,47 @@
                     <h2>Dublin Arthouse Movie Calendar</h2>
                 </header>
 
+                <section id="decommissioning">
+                    <div class="row">
+                        <div class="col-12-medium">
+                            <p>
+                                At some point in December 2026, the IFI changed
+                                their listing format and this page stopped
+                                working for them. Stella Cinemas hadn't been
+                                working for some time. This isn't the fault of
+                                the theaters involved -- it's my job to keep the
+                                scraping code updated as theaters make changes,
+                                of course!
+                            </p>
+                            <p>
+                                However, since I retired, I am no longer
+                                visiting Dublin several times a year. Further, I
+                                am maintaining a new version of this site for
+                                the Twin Cities in Minnesota, as well as
+                                maintaining the old Seattle version. I find that
+                                I don't have an appetite for maintaining this
+                                Dublin version as well, to my sadness. On the
+                                other hand I'm not entirely sure anyone else is
+                                using it.
+                            </p>
+                            <p>
+                                If you're capable with Python and interested in
+                                taking over maintenance, please reach out to me
+                                at <a href="mailto:durrell@innocence.com">durrell@innocence.com</a>.
+                                I would be more than happy to continue hosting
+                                the Web site if someone else was committed to
+                                maintaining the Python behind it. I would want
+                                to be confident that any other maintainer was
+                                capable of hand-writing the scraping code,
+                                rather than having someone sign up who's just
+                                going to point an LLM at it -- I could do that
+                                myself.
+                            </p>
+                        </div>
+                    </div>
+                </section>
                 <!-- Calendar -->
-                <section id="calendars">
+                <!--<section id="calendars">
                     <div class="row">
                         <div class="col-4 col-12-medium">
                             <section class="box article-list" id="calendar1"></section>
@@ -86,7 +125,7 @@
                         <div class="col-4 col-12-medium">
                             <section class="box article-list" id="calendar3"></section>
                         </div>
-                </section>
+                </section>-->
 
 
             </div>
@@ -101,7 +140,7 @@
                         <h2>Feeds</h2>
                     </header>
                     <p>
-                        The calendar feeds are designed for use with Google Calendar (follow <a
+                        The calendar feeds were designed for use with Google Calendar (follow <a
                             href="https://support.google.com/calendar/answer/37100">these
                             instructions</a>) or Apple Calendar (follow <a
                             href="https://support.apple.com/guide/calendar/subscribe-to-calendars-icl1022/mac">these
@@ -111,9 +150,9 @@
                     </p>
 
                     <p>
-                        The RSS feed will work with any RSS reader.
+                        The RSS feed worked with any RSS reader.
                     </p>
-                    <ul>
+                    <!--<ul>
                         <li><a href="film_calendar.ics" class="icon fa-calendar"> Combined Calendar Feed</a></li>
                         <li>
                             <span class="icon fa-calendar opener"> Per-Theater Calendar Feeds</span>
@@ -124,7 +163,7 @@
                             </ul>
                         </li>
                         <li><a href="film_calendar.rss" class="icon fa-rss"> RSS Feed</a></li>
-                    </ul>
+                    </ul>-->
                 </nav>
 
                 <!-- Section -->
@@ -153,11 +192,6 @@
                             <p>
                                 The Stella Cinemas, located in Rathmines and Ranaelagh, show a mix of new releases and
                                 classic films.
-                            </p>
-                            <p>
-                                This theater's listings are deactivated because of a recent change to their website,
-                                until and unless I rebuild it -- lower priority for me since they're primarily a
-                                new release cinema.
                             </p>
                         </article>
                     </div>
