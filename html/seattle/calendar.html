@@ -5,22 +5,29 @@
     Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
 <html lang='en' xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <link rel="stylesheet" href="assets/css/main.css" />
     <meta http-equiv="content-type" content="text/html; charset=utf-8">
-    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.css" rel="stylesheet" />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/ical.js/1.4.0/ical.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@fullcalendar/icalendar@5.11.3/main.global.min.js"></script>
+
+    <script src="https://unpkg.com/ical.js@2.2.1/dist/ical.es5.min.cjs"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@7.1.5/all/global.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@7.1.5/themes/classic/global.js"></script>
+    <link href='https://cdn.jsdelivr.net/npm/fullcalendar@7.1.5/skeleton.css' rel='stylesheet' />
+    <link href='https://cdn.jsdelivr.net/npm/fullcalendar@7.1.5/themes/classic/theme.css' rel='stylesheet' />
+
+    <script src="https://cdn.jsdelivr.net/npm/@fullcalendar/icalendar@7.1.5/global.js"></script>
+
     <script>
         theaterRe = /^([^:])+/;
 
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener("DOMContentLoaded", function () {
             const calendarIds = [
-                document.getElementById('calendar1'),
-                document.getElementById('calendar2'),
-                document.getElementById('calendar3')
+                document.getElementById("calendar1"),
+                document.getElementById("calendar2"),
+                document.getElementById("calendar3"),
             ];
 
             for (const [i, calendar] of calendarIds.entries()) {
@@ -28,34 +35,44 @@
                 var calDate = new Date();
                 calDate.setDate(baseDate.getDate() + i);
                 var fcalendar = new FullCalendar.Calendar(calendarIds[i], {
-                    height: 'auto',
+                    height: "auto",
                     initialView: "listDay",
                     initialDate: calDate,
                     events: {
-                        url: '/film_calendar.ics',
-                        format: 'ics'
+                        url: "film_calendar.ics",
+                        format: "ics",
                     },
                     headerToolbar: false,
                     listDayFormat: {
-                        month: 'short',
-                        day: 'numeric',
-                        year: 'numeric'
+                        month: "short",
+                        day: "numeric",
+                        year: "numeric",
                     },
-                    eventDidMount: function(info) {
-                        theater = info.event.extendedProps.location.match(theaterRe);
-                        info.event.setProp("title", theater[0] + ": " + info.event.title);
+                    eventDidMount: function (info) {
+                        theater =
+                            info.event.extendedProps.location.match(
+                                theaterRe,
+                            );
+                        info.event.setProp(
+                            "title",
+                            theater[0] + ": " + info.event.title,
+                        );
                     },
-                    dayHeaderContent: function(arg, createElement) {
+                    dayHeaderContent: function (arg, createElement) {
                         return createElement("h4", {}, arg.text);
-                    }
+                    },
+                    listItemEventTimeClass: "tc-time",
+                    listItemEventTitleClass: "tc-title",
+                    listItemEventClass: "tc-row",
+                    listItemEventBeforeClass: "tc-dot",
                 });
                 fcalendar.render();
-            };
+            }
         });
-
     </script>
     <title>Seattle Arthouse Movie Calendar</title>
 </head>
+
 <body class="no-sidebar is-preload">
     <div id="page-wrapper">
         <!-- Header Wrapper -->
@@ -112,7 +129,7 @@
         <div id="main-wrapper">
             <div class="wrapper style3">
                 <div class="inner">
-                    <div class="container">
+                    <div class="container" id="calendars">
                         <div class="row">
                             <div class="col-4 col-12-medium">
                                 <section class="box article-list" id="calendar1"></section>
@@ -128,21 +145,24 @@
                 </div>
             </div>
         </div><!-- Footer Wrapper -->
-    <div id="footer-wrapper">
-      <footer id="footer" class="container">
-          <div class="col-12">
-            <div id="copyright">
-              <ul class="menu">
-                <li>© Bryant Durrell. All rights reserved</li>
-                <li>Design: <a href="http://html5up.net">HTML5 UP</a>
-                </li>
-                <li>Header Photo: <a href="https://unsplash.com/@kristsll?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Krists Luhaers</a> on <a href="https://unsplash.com/?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
-                </li>
-              </ul>
-            </div>
-          </div>
+        <div id="footer-wrapper">
+            <footer id="footer" class="container">
+                <div class="col-12">
+                    <div id="copyright">
+                        <ul class="menu">
+                            <li>© Bryant Durrell. All rights reserved</li>
+                            <li>Design: <a href="http://html5up.net">HTML5 UP</a>
+                            </li>
+                            <li>Header Photo: <a
+                                    href="https://unsplash.com/@kristsll?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Krists
+                                    Luhaers</a> on <a
+                                    href="https://unsplash.com/?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
         </div>
-      </footer>
+        </footer>
     </div>
 
     </div><!-- Scripts -->
@@ -153,4 +173,5 @@
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
+
 </html>

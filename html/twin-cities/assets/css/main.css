@@ -2,6 +2,15 @@
 @import url("https://fonts.googleapis.com/css?family=Open+Sans:300,600,300italic,600italic");
 
 /*
+    My modifications for fullcalendar display purposes
+*/
+
+#calendars .tc-time  { width: auto; max-width: none; }
+#calendars .tc-title { white-space: normal; overflow: visible; }
+#calendars .tc-row { align-items: flex-start; }
+#calendars .tc-dot { margin-top: 7px; }
+
+/*
 	Catalyst by Pixelarity
 	pixelarity.com | hello@pixelarity.com
 	License: pixelarity.com/license

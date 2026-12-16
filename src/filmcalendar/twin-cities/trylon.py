@@ -45,7 +45,7 @@ class FilmCalendarTrylonCinema(filmcalendar.FilmCalendar):
         # Film duration is pretty non-structured so here's a lot of effort to extract it
 
         # The horrible regex is because Trylon film pages sometimes use en-dash as
-        # opposed to a bare dash, so there's I use this horrible escaped bit to
+        # opposed to a bare dash, so I use this horrible escaped bit to
         # catch every possible dash.
         film_duration_element = soup.find("strong", string=duration_re)
         if film_duration_element:

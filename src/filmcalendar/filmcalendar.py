@@ -1,4 +1,4 @@
-from datetime import datetime, timedelta
+from datetime import UTC, datetime, timedelta
 from importlib.metadata import PackageNotFoundError, version
 
 import feedgenerator
@@ -57,7 +57,7 @@ class FilmCalendar:
 
         # Required components
         event.add("summary", summary)
-        event.add("dtstart", vDatetime(dtstart))
+        event.add("dtstart", dtstart.astimezone(UTC))
         event.add("duration", duration)
 
         # Optional components
@@ -69,7 +69,7 @@ class FilmCalendar:
             event.add("location", location)
 
         # Auto-generated components
-        event.add("dtstamp", vDatetime(datetime.now(tz=self.timezone)))
+        event.add("dtstamp", vDatetime(datetime.now(tz=UTC)))
 
         uid_hash = xxhash.xxh64()
         uid_hash.update(f"{dtstart}-{url}".encode())
@@ -88,7 +88,7 @@ class FilmCalendar:
         for event in self.cal.walk(name="vevent"):
             theater_name = event.decoded("location").split(":")[0]
             event_name = event.decoded("summary")
-            event_time = event["dtstart"].dt.strftime("%b %d, %I:%M %p")
+            event_time = event["dtstart"].dt.astimezone(self.timezone).strftime("%b %d, %I:%M %p")
             event_description = f"{theater_name}: {event_name} ({event_time})"
             feed.add_item(
                 title=event_description,
