@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import importlib
+import logging
 
 import click
 import tomli
@@ -45,12 +46,18 @@ def check_theaters_click(ctx, param, value):
     multiple=True,
     callback=check_theaters_click,
 )
+@click.option(
+    "--loglevel",
+    type=click.Choice(['debug', 'info', 'warning', 'error', 'critical']),
+    default="warning",
+    help="Logging level"
+)
 @click.argument(
     "directory",
     default=".",
     type=click.Path(exists=True),
 )
-def cli(config, theater, directory):
+def cli(config, loglevel, theater, directory):
     """
     This script crawls movie theaters and generates calendar and RSS files.
     By default, all known theaters are crawled. Optionally specify DIRECTORY
@@ -59,7 +66,14 @@ def cli(config, theater, directory):
 
     config_data = load_config(config.name)
 
+    logging.basicConfig(
+        level = loglevel.upper(),
+        format = '{asctime},{levelname:8s},{pathname}:{lineno},{message}', style='{',
+    )
+    logger = logging.getLogger(__name__)
+
     films = FilmCalendar(
+        logger=logger,
         calendar_name=config_data["calendar_name"],
         timezone=config_data["timezone"],
         site_url=config_data["site_url"],
@@ -73,7 +87,9 @@ def cli(config, theater, directory):
             theater_module, f"FilmCalendar{config_data['Theaters'][t].replace(' ', '')}"
         )
 
+        logger.info(f"Initializing {config_data["Theaters"][t]} scrape")
         theater_calendar = klass(
+            logger=logger,
             calendar_name=f"{config_data['Theaters'][t]} Movie Calendar",
             theater_name=config_data["Theaters"][t],
             timezone=config_data["timezone"],
@@ -86,8 +102,12 @@ def cli(config, theater, directory):
             theater_calendar.write(f"{directory}/{t}.ics")
             films.append_filmcalendar(theater_calendar)
 
-    films.write(f"{directory}/film_calendar.ics")
-    films.writerss(f"{directory}/film_calendar.rss")
+    logger.info(f"Found {len(films)} movies for {config_data["Theaters"][t]}")
+    if len(films) > 0:
+        films.write(f"{directory}/film_calendar.ics")
+        films.writerss(f"{directory}/film_calendar.rss")
+    else:
+        logger.warning(f"Found zero movies for {config_data["Theaters"][t]}")
 
 
 if __name__ == "__main__":

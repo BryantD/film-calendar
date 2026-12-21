@@ -10,6 +10,7 @@ from icalendar import Calendar, Event, vDatetime
 class FilmCalendar:
     def __init__(
         self,
+        logger,
         calendar_name="Arthouse Movie Calendar",
         theater_name="",
         timezone="US/Pacific",
@@ -19,6 +20,8 @@ class FilmCalendar:
             self.__version__ = version("film-calendar")
         except PackageNotFoundError:  # running from source, not installed
             self.__version__ = "0.0.0+unknown"
+
+        self.logger = logger
 
         self.timezone_string = timezone
         try:
@@ -40,6 +43,9 @@ class FilmCalendar:
         self.cal.add("prodid", f"-//{calendar_name}//NONSGML Event Calendar//EN")
         self.cal.add("x-wr-calname", calendar_name)
         self.cal.add("x-wr-timezone", self.timezone_string)
+
+    def __len__(self):
+        return len(self.cal)
 
     def append_filmcalendar(self, calendar):
         for event in calendar.cal.walk(name="vevent"):
@@ -76,6 +82,7 @@ class FilmCalendar:
         event.add("uid", uid_hash.hexdigest())
 
         self.cal.add_component(event)
+        self.logger.info(f"Added {summary} at {dtstart}")
 
     def writerss(self, filename="film_calendar.rss"):
         feed = feedgenerator.Rss201rev2Feed(
@@ -98,12 +105,14 @@ class FilmCalendar:
                 unique_id_is_permalink=False,
             )
 
+        self.logger.info(f"writing RSS,{filename}")
         f = open(filename, "w")
         feed.write(f, "utf-8")
         f.close()
 
     def write(self, filename="film_calendar.ics"):
         self.cal.add("last-modified", vDatetime(datetime.now(tz=self.timezone)))
+        self.logger.info(f"writing RSS,{filename}")
         f = open(filename, "wb")
         f.write(self.cal.to_ical())
         f.close()
