@@ -35,8 +35,8 @@ class FilmCalendarTrylonCinema(filmcalendar.FilmCalendar):
             req = requests.get(film_url, headers=headers, timeout=30)
             req.raise_for_status()
         except Exception as e:
-            logger.error(f"Error fetching Trylon Cinema film page: {e}")
-            raise
+            logger.error(f"Error fetching {self.theater} film page: {e}")
+            return
 
         soup = BeautifulSoup(req.text, "html.parser")
 
@@ -52,7 +52,7 @@ class FilmCalendarTrylonCinema(filmcalendar.FilmCalendar):
             film_duration_str = film_duration_element.get_text()
         else:
             # Fallback for duration is 120 minutes
-            logger.info(f"Duration not found for {film_url}")
+            logger.info(f"Duration not found for {film_url} at {self.theater}")
             film_duration_str = "120m"
 
         try:
@@ -60,8 +60,8 @@ class FilmCalendarTrylonCinema(filmcalendar.FilmCalendar):
                 minutes=int(duration_minutes_re.search(film_duration_str).group(1))
             )
         except Exception as e:
-            logger.error(
-                f"{e} while getting duration for {film_url} from {film_duration_str}"
+            logger.warning(
+                f"{e} while getting duration for {film_url} from {film_duration_str} at {self.theater}"
             )
             film_duration = timedelta(minutes=120)
 
@@ -76,7 +76,7 @@ class FilmCalendarTrylonCinema(filmcalendar.FilmCalendar):
                 )
                 showtime_date = self.timezone.localize(showtime_date)
             except Exception as e:
-                logger.error(f"Error: {e} getting showtimes from {film_url}")
+                logger.warning(f"Error: {e} getting showtimes from {film_url} at {self.theater}")
 
             if showtime_date > self.timezone.localize(datetime.now()):
                 self.add_event(
@@ -99,11 +99,11 @@ class FilmCalendarTrylonCinema(filmcalendar.FilmCalendar):
         # Step 1: scrape showings. The big JSON blob is not actually accurate,
         # so future me should ignore the tempting easy path.
         try:
-            logger.info(f"Fetching calendar page: {self.calendar_url}")
+            logger.info(f"Fetching calendar page for {self.theater}: {self.calendar_url}")
             req = requests.get(self.calendar_url, headers=headers, timeout=30)
             req.raise_for_status()
         except Exception as e:
-            logger.error(f"Error fetching Trylon Cinema calendar: {e}")
+            logger.error(f"Error fetching {self.theater} calendar: {e}")
             raise
 
         soup = BeautifulSoup(req.text, "html.parser")
@@ -121,7 +121,7 @@ class FilmCalendarTrylonCinema(filmcalendar.FilmCalendar):
             if film_url not in film_pages:
                 film_pages.append(film_url)
 
-        logger.info(f"Found {len(film_pages)} movie pages to scrape")
+        logger.info(f"Found {len(film_pages)} movie pages to scrape at {self.theater}")
 
         # Step 2: Scrape each individual movie page
         # for movie in film_showings:
@@ -129,5 +129,5 @@ class FilmCalendarTrylonCinema(filmcalendar.FilmCalendar):
             try:
                 self._scrape_and_save_film_page(film_url, headers)
             except Exception as e:
-                logger.warning(f"Error scraping movie page {film_url}: {e}")
+                logger.warning(f"Error scraping movie page {film_url} at {self.theater}: {e}")
                 continue
