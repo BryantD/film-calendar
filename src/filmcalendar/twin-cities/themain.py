@@ -31,7 +31,7 @@ class FilmCalendarTheMainCinema(filmcalendar.FilmCalendar):
             req = requests.get(film_url, headers=headers, timeout=30)
             req.raise_for_status()
         except Exception as e:
-            logger.error(f"Error fetching Main Cinema film page: {e}")
+            logger.warning(f"Error fetching {self.theater} film page: {e}")
             raise
 
         soup = BeautifulSoup(req.text, "html.parser")
@@ -47,12 +47,12 @@ class FilmCalendarTheMainCinema(filmcalendar.FilmCalendar):
             film_duration_str = film_duration_element.get_text()
         else:
             # Fallback for duration is 120 minutes
-            logger.info(f"Duration not found for {film_url}")
+            logger.info(f"Duration not found for {film_url} at {self.theater}")
             film_duration_str = "120 min"
         try:
             film_duration = timedelta(minutes=int(film_duration_str[:-3]))
         except ValueError:
-            logger.info(f"{film_duration_str} could not be converted to int")
+            logger.info(f"{film_duration_str} could not be converted to int for {film_title} at {self.theater}")
             film_duration = timedelta(minutes=120)
 
         # On to showtimes
@@ -90,11 +90,11 @@ class FilmCalendarTheMainCinema(filmcalendar.FilmCalendar):
         """Fetch now playing or coming soon using the WP API"""
         group_url = f"{self.calendar_api_url}?page={group}"
         try:
-            logger.info(f"Fetching calendar page: {group_url}")
+            logger.info(f"Fetching calendar page for {self.theater}: {group_url}")
             req = requests.get(group_url, headers=headers, timeout=30)
             req.raise_for_status()
         except Exception as e:
-            logger.error(f"Error fetching Main Cinema calendar: {e}")
+            logger.error(f"Error fetching {self.theater} calendar: {e}")
             raise
 
         film_data = json.loads(req.text)
@@ -115,7 +115,7 @@ class FilmCalendarTheMainCinema(filmcalendar.FilmCalendar):
         film_pages = []
         film_pages.extend(self._fetch_film_group(headers, "now-showing"))
         film_pages.extend(self._fetch_film_group(headers, "coming-soon"))
-        logger.info(f"Found {len(film_pages)} movie pages to scrape")
+        logger.info(f"Found {len(film_pages)} movie pages to scrape at {self.theater}")
 
         # Step 2: Scrape each individual movie page
         # for movie in film_showings:
@@ -123,5 +123,5 @@ class FilmCalendarTheMainCinema(filmcalendar.FilmCalendar):
             try:
                 self._scrape_and_save_film_page(film_url, headers)
             except Exception as e:
-                logger.warning(f"Error scraping movie page {film_url}: {e}")
+                logger.error(f"Error scraping movie page {film_url}: {e}")
                 continue
