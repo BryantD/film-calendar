@@ -28,7 +28,7 @@ class FilmCalendarTheHeightsTheater(filmcalendar.FilmCalendar):
             req = requests.get(film_url, headers=headers, timeout=30)
             req.raise_for_status()
         except Exception as e:
-            logger.error(f"Error fetching Heights Theater film page: {e}")
+            logger.error(f"Error fetching {self.theater} film page: {e}")
             raise
 
         soup = BeautifulSoup(req.text, "html.parser")
@@ -68,11 +68,11 @@ class FilmCalendarTheHeightsTheater(filmcalendar.FilmCalendar):
 
     def _fetch_calendar(self, headers, month, year):
         try:
-            logger.info(f"Fetching calendar page: {self.calendar_url}/{month}/{year}")
+            logger.info(f"Fetching calendar page for {self.theater}: {self.calendar_url}/{month}/{year}")
             req = requests.get(self.calendar_url, headers=headers, timeout=30)
             req.raise_for_status()
         except Exception as e:
-            logger.error(f"Error fetching Heights calendar: {e}")
+            logger.error(f"Error fetching self.theater calendar: {e}")
             raise
 
         # Narrow the soup down to the main tag first to avoid random
@@ -92,7 +92,7 @@ class FilmCalendarTheHeightsTheater(filmcalendar.FilmCalendar):
             if film_url not in film_pages:
                 film_pages.append(film_url)
 
-        logger.info(f"Found {len(film_pages)} movie pages to scrape")
+        logger.info(f"Found {len(film_pages)} movie pages to scrape at {self.theater}")
         return film_pages
 
     def fetch_films(self):
@@ -124,5 +124,5 @@ class FilmCalendarTheHeightsTheater(filmcalendar.FilmCalendar):
             try:
                 self._scrape_and_save_film_page(film_url, headers)
             except Exception as e:
-                logger.warning(f"Error scraping movie page {film_url}: {e}")
+                logger.error(f"Error scraping movie page {film_url}: {e}")
                 continue
