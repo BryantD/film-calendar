@@ -1,0 +1,697 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Movie",
+      "name": "Sami Blood",
+      "url": "https://trilinguacinema.org/movies/sami-blood/",
+      "description": "Elle Marja, 14, is a reindeer-breeding Sami girl. Exposed to the racism of the 1930s and phrenological examinations...",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/01133034/vSQWzjzmZONLGDPnzWa1e7xRfr8-scaled.jpg",
+      "dateCreated": "2017-03-03",
+      "duration": "PT1H50M",
+      "genre": [
+        "Drama"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Julius Fleischanderl"
+        },
+        {
+          "@type": "Person",
+          "name": "Lene Cecilia Sparrok"
+        },
+        {
+          "@type": "Person",
+          "name": "Maj-Doris Rimpi"
+        },
+        {
+          "@type": "Person",
+          "name": "Mia Sparrok"
+        },
+        {
+          "@type": "Person",
+          "name": "Olle Sarri"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Amanda Kernell"
+        }
+      ],
+      "inLanguage": "Swedish",
+      "@id": "https://trilinguacinema.org/movies/sami-blood/#movie"
+    },
+    {
+      "@type": "Movie",
+      "name": "Nuisance Bear",
+      "url": "https://trilinguacinema.org/movies/nuisance-bear/",
+      "description": "The bear is back.",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/07142631/bo2HD9KNt9TggBYG23OsopGOjQK-scaled.jpg",
+      "dateCreated": "2026-11-06",
+      "duration": "PT1H29M",
+      "genre": [
+        "Documentary"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Mike Tunalaaq Gibbons"
+        },
+        {
+          "@type": "Person",
+          "name": "Saad Kassis-Mohamed"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Gabriela Osio Vanden"
+        },
+        {
+          "@type": "Person",
+          "name": "Jack Weisman"
+        }
+      ],
+      "inLanguage": "English",
+      "@id": "https://trilinguacinema.org/movies/nuisance-bear/#movie"
+    },
+    {
+      "@type": "Movie",
+      "name": "Universal Language",
+      "url": "https://trilinguacinema.org/movies/universal-language/",
+      "description": "This film longs to hold you.",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/01133807/wS5pdSFLjzFzBCwa8kTE368jb4U-scaled.jpg",
+      "dateCreated": "2024-09-20",
+      "duration": "PT1H29M",
+      "genre": [
+        "Comedy",
+        "Drama"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Mani Soleymanlou"
+        },
+        {
+          "@type": "Person",
+          "name": "Matthew Rankin"
+        },
+        {
+          "@type": "Person",
+          "name": "Pirouz Nemati"
+        },
+        {
+          "@type": "Person",
+          "name": "Rojina Esmaeili"
+        },
+        {
+          "@type": "Person",
+          "name": "Saba Vahedyousefi"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Matthew Rankin"
+        }
+      ],
+      "inLanguage": "French",
+      "@id": "https://trilinguacinema.org/movies/universal-language/#movie"
+    },
+    {
+      "@type": "Movie",
+      "name": "Blue Heron",
+      "url": "https://trilinguacinema.org/movies/blue-heron/",
+      "description": "A testament to the things we carry with us.",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/21104350/4hfMbVbYc2gsMnSE1K8Oc9LQH4j-scaled.jpg",
+      "dateCreated": "2026-03-21",
+      "duration": "PT1H31M",
+      "genre": [
+        "Drama"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Ádám Tompa"
+        },
+        {
+          "@type": "Person",
+          "name": "Edik Beddoes"
+        },
+        {
+          "@type": "Person",
+          "name": "Eylul Guven"
+        },
+        {
+          "@type": "Person",
+          "name": "Iringó Réti"
+        },
+        {
+          "@type": "Person",
+          "name": "Liam Serg"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Sophy Romvari"
+        }
+      ],
+      "inLanguage": "English",
+      "@id": "https://trilinguacinema.org/movies/blue-heron/#movie"
+    },
+    {
+      "@type": "Movie",
+      "name": "Frozen II",
+      "url": "https://trilinguacinema.org/movies/frozen-ii/",
+      "description": "The past is not what it seems.",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/21175247/mINJaa34MtknCYl5AjtNJzWj8cD-scaled.jpg",
+      "dateCreated": "2019-11-20",
+      "duration": "PT1H43M",
+      "genre": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Evan Rachel Wood"
+        },
+        {
+          "@type": "Person",
+          "name": "Idina Menzel"
+        },
+        {
+          "@type": "Person",
+          "name": "Jonathan Groff"
+        },
+        {
+          "@type": "Person",
+          "name": "Josh Gad"
+        },
+        {
+          "@type": "Person",
+          "name": "Kristen Bell"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Chris Buck"
+        },
+        {
+          "@type": "Person",
+          "name": "Jennifer Lee"
+        }
+      ],
+      "inLanguage": "English",
+      "@id": "https://trilinguacinema.org/movies/frozen-ii/#movie"
+    },
+    {
+      "@type": "Movie",
+      "name": "The Snow Queen",
+      "url": "https://trilinguacinema.org/movies/the-snow-queen/",
+      "description": "The film that inspired Hayao Miyazaki. ",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/21184224/ptCK2qAyGEmQBys3cImY6o6qAyp.jpg",
+      "dateCreated": "1957-10-22",
+      "duration": "PT1H1M",
+      "genre": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Anna Komolova"
+        },
+        {
+          "@type": "Person",
+          "name": "Galina Kozhakina"
+        },
+        {
+          "@type": "Person",
+          "name": "Mariya Babanova"
+        },
+        {
+          "@type": "Person",
+          "name": "Vladimir Gribkov"
+        },
+        {
+          "@type": "Person",
+          "name": "Yanina Zheymo"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Lev Atamanov"
+        }
+      ],
+      "inLanguage": "Russian",
+      "@id": "https://trilinguacinema.org/movies/the-snow-queen/#movie"
+    },
+    {
+      "@type": "Movie",
+      "name": "The White Reindeer",
+      "url": "https://trilinguacinema.org/movies/the-white-reindeer/",
+      "description": "Finland's greatest horror movie. ",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/11/30145310/Image-11-30-26-at-2.52%E2%80%AFPM.png",
+      "dateCreated": "1952-07-18",
+      "duration": "PT1H8M",
+      "genre": [
+        "Fantasy",
+        "Horror"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Åke Lindman"
+        },
+        {
+          "@type": "Person",
+          "name": "Arvo Lehesmaa"
+        },
+        {
+          "@type": "Person",
+          "name": "Jouni Tapiola"
+        },
+        {
+          "@type": "Person",
+          "name": "Kalervo Nissilä"
+        },
+        {
+          "@type": "Person",
+          "name": "Mirjami Kuosmanen"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Erik Blomberg"
+        }
+      ],
+      "inLanguage": "Finnish",
+      "@id": "https://trilinguacinema.org/movies/the-white-reindeer/#movie"
+    },
+    {
+      "@type": "Movie",
+      "name": "Light Pillar",
+      "url": "https://trilinguacinema.org/movies/light-pillar/",
+      "description": "People are comparing this gorgeous 2D indie animated feature from China to ROBOT DREAMS&#8211;and saying it has one...",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/19123625/7G9LpBvpUQXz0IlAodOLMb7zawq.jpg",
+      "dateCreated": "2027-01-08",
+      "duration": "PT1H30M",
+      "genre": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Dong Chengpeng"
+        },
+        {
+          "@type": "Person",
+          "name": "Qing Yi"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Zao Xu"
+        }
+      ],
+      "inLanguage": "Chinese",
+      "@id": "https://trilinguacinema.org/movies/light-pillar/#movie"
+    },
+    {
+      "@type": "Movie",
+      "name": "Teenage Sex and Death at Camp Miasma",
+      "url": "https://trilinguacinema.org/movies/teenage-sex-and-death-at-camp-miasma/",
+      "description": "Blood. Lust.",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/23170518/jcGvB76v8p1sqYXXkBetWASV0uM-scaled.jpg",
+      "dateCreated": "2026-08-06",
+      "duration": "PT1H52M",
+      "genre": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "actor": [
+        {
+          "@type": "Person",
+          "name": "Amanda Fix"
+        },
+        {
+          "@type": "Person",
+          "name": "Arthur Conti"
+        },
+        {
+          "@type": "Person",
+          "name": "Eva Victor"
+        },
+        {
+          "@type": "Person",
+          "name": "Gillian Anderson"
+        },
+        {
+          "@type": "Person",
+          "name": "Hannah Einbinder"
+        }
+      ],
+      "director": [
+        {
+          "@type": "Person",
+          "name": "Jane Schoenbrun"
+        }
+      ],
+      "inLanguage": "English",
+      "@id": "https://trilinguacinema.org/movies/teenage-sex-and-death-at-camp-miasma/#movie"
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "Sami Blood - 12/25/26 @ 8:15 pm",
+      "description": "Sami Blood | Friday, Dec 25, 8:15 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/01133034/vSQWzjzmZONLGDPnzWa1e7xRfr8-scaled.jpg",
+      "startDate": "2026-12-25T20:15:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/10496/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "General Admission",
+          "price": "5",
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/10496/",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "endDate": "2026-12-25T22:08:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/sami-blood/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "Nuisance Bear - 12/26/26 @ 4:25 pm",
+      "description": "Nuisance Bear | Saturday, Dec 26, 4:25 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/07142631/bo2HD9KNt9TggBYG23OsopGOjQK-scaled.jpg",
+      "startDate": "2026-12-26T16:25:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/11659/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "General Admission",
+          "price": "5",
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/11659/",
+          "availability": "https://schema.org/SoldOut"
+        }
+      ],
+      "endDate": "2026-12-26T17:57:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/nuisance-bear/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "Nuisance Bear - 12/26/26 @ 6:20 pm",
+      "description": "Nuisance Bear | Saturday, Dec 26, 6:20 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/07142631/bo2HD9KNt9TggBYG23OsopGOjQK-scaled.jpg",
+      "startDate": "2026-12-26T18:20:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/11164/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Admission",
+          "price": 0,
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/11164/",
+          "availability": "https://schema.org/SoldOut"
+        }
+      ],
+      "endDate": "2026-12-26T19:52:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/nuisance-bear/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "Universal Language - 1/1/27 @ 5:45 pm",
+      "description": "Universal Language | Friday, Jan 1, 5:45 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/01133807/wS5pdSFLjzFzBCwa8kTE368jb4U-scaled.jpg",
+      "startDate": "2027-01-01T17:45:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/12430/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "General Admission",
+          "price": "5",
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/12430/",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "endDate": "2027-01-01T19:17:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/universal-language/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "Blue Heron - 1/1/27 @ 8:00 pm",
+      "description": "Blue Heron | Friday, Jan 1, 8:00 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/21104350/4hfMbVbYc2gsMnSE1K8Oc9LQH4j-scaled.jpg",
+      "startDate": "2027-01-01T20:00:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/12338/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "General Admission",
+          "price": "5",
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/12338/",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "endDate": "2027-01-01T21:34:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/blue-heron/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "Frozen II - 1/2/27 @ 10:00 am",
+      "description": "Frozen II | Saturday, Jan 2, 10:00 AM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/21175247/mINJaa34MtknCYl5AjtNJzWj8cD-scaled.jpg",
+      "startDate": "2027-01-02T10:00:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/12370/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Admission",
+          "price": 0,
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/12370/",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "endDate": "2027-01-02T11:46:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/frozen-ii/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "The Snow Queen - 1/2/27 @ 4:00 pm",
+      "description": "The Snow Queen | Saturday, Jan 2, 4:00 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/21184224/ptCK2qAyGEmQBys3cImY6o6qAyp.jpg",
+      "startDate": "2027-01-02T16:00:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/12376/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "General Admission",
+          "price": "5",
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/12376/",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "endDate": "2027-01-02T17:04:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/the-snow-queen/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "The White Reindeer - 1/2/27 @ 5:30 pm",
+      "description": "The White Reindeer | Saturday, Jan 2, 5:30 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/11/30145310/Image-11-30-26-at-2.52%E2%80%AFPM.png",
+      "startDate": "2027-01-02T17:30:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/10439/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "General Admission",
+          "price": "5",
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/10439/",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "endDate": "2027-01-02T18:41:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/the-white-reindeer/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "Light Pillar - 1/8/27 @ 5:45 pm",
+      "description": "Light Pillar | Friday, Jan 8, 5:45 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/19123625/7G9LpBvpUQXz0IlAodOLMb7zawq.jpg",
+      "startDate": "2027-01-08T17:45:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/12333/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "General Admission",
+          "price": "5",
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/12333/",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "endDate": "2027-01-08T19:18:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/light-pillar/#movie"
+      }
+    },
+    {
+      "@type": "ScreeningEvent",
+      "name": "Teenage Sex and Death at Camp Miasma - 1/15/27 @ 8:00 pm",
+      "description": "Teenage Sex and Death at Camp Miasma | Friday, Jan 15, 8:00 PM | Trilingua Cinema",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/12/23170518/jcGvB76v8p1sqYXXkBetWASV0uM-scaled.jpg",
+      "startDate": "2027-01-15T20:00:00-06:00",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "organizer": {
+        "@id": "https://trilinguacinema.org/#theater"
+      },
+      "url": "https://trilinguacinema.org/purchase/12438/",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "General Admission",
+          "price": "5",
+          "priceCurrency": "USD",
+          "url": "https://trilinguacinema.org/purchase/12438/",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "endDate": "2027-01-15T21:55:00-06:00",
+      "workPresented": {
+        "@id": "https://trilinguacinema.org/movies/teenage-sex-and-death-at-camp-miasma/#movie"
+      }
+    },
+    {
+      "@type": "MovieTheater",
+      "name": "Trilingua Cinema",
+      "url": "https://trilinguacinema.org/",
+      "logo": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/07/01112217/Trilingua-header-new.png",
+      "image": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/400/2026/07/01112217/Trilingua-header-new.png",
+      "hasMap": "https://www.google.com/maps/place/1105+Greenbrier+St,+St+Paul,+MN+55106/data=!4m2!3m1!1s0x52b2d53cf08c1a03:0x1d55903735669275?sa=X&#038;ved=1t:242&#038;ictx=111",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1105 Greenbrier St. Saint Paul, MN 55106",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/trilinguacinema",
+        "https://www.instagram.com/trilinguacinema"
+      ],
+      "@id": "https://trilinguacinema.org/#theater"
+    }
+  ]
+}
